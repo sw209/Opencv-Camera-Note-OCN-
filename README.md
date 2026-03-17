@@ -27,3 +27,8 @@ Python과 OpenCV를 이용해 구현한 간단한 비디오 레코더 프로그�
 python video_recorder.py
 - IP 주소 등으로 카메라 사용
 python video_recorder.py http://IP_ADDRESS:PORT/video
+
+## 프로그램 실행화면
+
+![Program Screenshot](test1.png)
+![Program Screenshot](test2.png)

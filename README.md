@@ -1,4 +1,4 @@
-# OCN - OpenCV Camera Node
+# OCN - OpenCV Camera Note
 
 Python과 OpenCV를 이용해 구현한 간단한 비디오 레코더 프로그램입니다.  
 웹캠 또는 IP 카메라 스트림을 화면에 출력하고, 영상을 녹화하여 파일로 저장할 수 있습니다.
